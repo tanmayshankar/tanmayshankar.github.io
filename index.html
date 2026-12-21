@@ -191,13 +191,13 @@
 					<font size="3"> tanmay.shankar <font color=#FF0000>[at]</font>  gmail <font color=#FF0000>[dot]</font> com </font>
 			  	</p>
 			  	<p>
-					<p style = "text-align:justify">I'm a Research Scientist at <a href="https://rai-inst.com/" target="_blank">the RAI Institute!</a> My work at RAI has looked at how robots can learn from diverse sources of information, using demonstrations, instruction and interaction. 
-					<p style = "text-align:justify">I did my Ph.D. at the <A href="http://www.ri.cmu.edu/" target="_blank">Robotics Institute</A> at <A href="http://www.cmu.edu" target="_blank"> Carnegie Mellon University</A>, working with <A href="https://www.cs.cmu.edu/~./jeanoh/" target="_blank">Jean Oh</a> on learning and translating skills across humans and robots. Here's my <a href="https://youtu.be/w2CKzu_nkOU"> thesis defense</a> talk! Here's a description of my <a href="javascript:toggleblock('researchphil')"> broader research interests and philosophy</a>! 
+					<p style = "text-align:justify">I'm a Research Scientist at <a href="https://rai-inst.com/" target="_blank">the RAI Institute</a>, on the Watch Understand Do project. I study how robots can quickly and efficiently learn new tasks from diverse sources of information, namely demonstrations, instruction, and experience. At RAI, I've worked on bootstrapping dexterous bimanual robot policy learning from agentic and human demonstrations. I was also the Technical Lead of the Show, Don't Tell effort, leading our team to four deliverables: a robot demo, a research paper, an explainer video, and a blog post. 
+					<p style = "text-align:justify">I did my Ph.D. at the <A href="http://www.ri.cmu.edu/" target="_blank">Robotics Institute</A> at <A href="http://www.cmu.edu" target="_blank"> Carnegie Mellon University</A>, working with <A href="https://www.cs.cmu.edu/~./jeanoh/" target="_blank">Jean Oh</a> on learning and translating temporal abstractions of behavior across humans and robots. Here's my <a href="https://youtu.be/w2CKzu_nkOU"> thesis defense</a> talk! Here's a description of my <a href="javascript:toggleblock('researchphil')"> broader research interests and philosophy</a>! 
 			  	</p>				
 				  <div id="researchphil" class="researchphil">
 					  <p>
 							<p style = "text-align:justify"> 
-							I'm interested in exploring how robots can best use diverse sources of information to learn to solve new tasks efficiently. I believe robots should leverage complementary modalities of demonstrations, instruction and interaction together. Recently, this has looked like what mix of agentic demonstrations, human demonstrations, tele-operated data we should use for efficient policy learning. Much of my work has adopted representation learning perspectives, borrowing ideas from unsupervised learning, machine translation, and probalistic inference. I strongly believe in such interdisciplinary research; for example, my past work has made connections between cross-domain imitation learning and unsupervised machine translation, between value iteration and neural network architectural components, and more. 
+							I'm interested in exploring how robots can best use diverse sources of information to learn to solve new tasks efficiently. I believe robots should leverage complementary modalities of demonstrations, instruction and interaction together. Recently, this has looked like what mix of agentic demonstrations, human demonstrations, tele-operated data we should use for efficient policy learning, particularly for dexterous bimanual robots. Much of my work has adopted representation learning perspectives, borrowing ideas from unsupervised learning, machine translation, and probalistic inference. I strongly believe in such interdisciplinary research; for example, my past work has made connections between cross-domain imitation learning and unsupervised machine translation, between value iteration and neural network architectural components, and more. 
 							</p>
 						  	<p style = "text-align:justify">
 							I believe much of my research is not only applicable to robots, but also to dextrous prosthetic hands. I am passionate about how I can explore prosthetics as an application domain. This stems from a broader interest in the potential for assistive and rehabilitational robotics, an area I have been passionate about since my undergrad. 
@@ -339,6 +339,116 @@
 				</div>
 			</td>
 		</tr> 
+
+		<!-- SDT media: explainer video, demo clips, and figures from the blog post -->
+		<tr>
+			<td colspan="2" align="center">
+				<div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center; align-items:flex-start;">
+					<div style="flex:1 1 360px; max-width:480px;">
+						<div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden;">
+							<iframe src="https://www.youtube.com/embed/gj4p0pc6KWc" title="Show, Don't Tell explainer video" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+						</div>
+						<small><i>Explainer video</i></small>
+					</div>
+					<div style="flex:1 1 360px; max-width:480px;">
+						<video controls muted loop playsinline preload="none" style="width:100%;">
+							<source src="https://rai-inst.com/wp-content/uploads/2026/06/Execution_all_sb_NoLight.mp4" type="video/mp4">
+						</video>
+						<small><i>Demo: Spot executing tasks with novel objects</i></small>
+					</div>
+					<div style="flex:1 1 360px; max-width:480px;">
+						<video controls muted loop playsinline preload="metadata" style="width:100%;">
+							<source src="https://rai-inst.com/wp-content/uploads/2026/06/Blog_Search_Spot_Only-1-1.mp4" type="video/mp4">
+						</video>
+						<small><i>Searching for a novel object (robot view). More videos in the <a href="https://rai-inst.com/resources/blog/show-dont-tell-detecting-novel-objects-by-watching-human-demonstrations/" target="_blank">blog post</a>.</i></small>
+					</div>
+					<div style="flex:1 1 360px; max-width:480px;">
+						<video controls muted loop playsinline preload="metadata" style="width:100%;">
+							<source src="https://rai-inst.com/wp-content/uploads/2026/06/MOD_Dataset-1.mp4" type="video/mp4">
+						</video>
+						<small><i>Converting human demonstrations into labeled detection data</i></small>
+					</div>
+					<div style="flex:1 1 360px; max-width:480px;">
+						<img src="https://rai-inst.com/wp-content/uploads/2026/06/NovelVsCommon-1024x559.png" alt="Novel versus common objects" style="width:100%;" loading="lazy">
+						<small><i>Detecting novel versus common objects</i></small>
+					</div>
+				</div>
+			</td>
+		</tr>
+
+		<!-- ###################################################################### -->
+		<!-- Bimanual dexterous policy learning (RAI) -->
+		<!-- ###################################################################### -->
+
+		<tr>
+			<td width="25%" align="center">
+				<img src='data/media/Images/media_placeholder.svg' width="300" alt="Dexterous bimanual policy learning">
+			</td>
+			<td valign="center" width="70%">
+				<div id="summary">
+					<papertitle>
+					Dexterous Bimanual Policy Post-Training Leveraging Demonstrations
+					</papertitle>
+					<div style="height:5px;font-size:1px;">&nbsp;</div>
+					<font color=#696969> Work at the Robotics and AI Institute </font>
+					<div style="height:15px;font-size:1px;">&nbsp;</div>
+				</div>
+				<div id="detail">
+				<i>
+					<p><p style = "text-align:justify">
+					I implemented end-to-end training recipes for pre-training and post-training policies for multi-fingered, dexterous bimanual robots, outperforming existing recipes by ~70% in task success rate. 
+					These include pre- and mid-training recipes such as agentic-demonstration-bootstrapped RL, IL co-training, and curriculum RL, which set up downstream Sim2Real transfer and RL post-training. 
+					</p>
+				</i>
+				</div>
+			</td>
+		</tr>
+
+		<tr>
+			<td width="25%" align="center">
+				<img src='data/media/Images/media_placeholder.svg' width="300" alt="Recovery behavior in imitation learning">
+			</td>
+			<td valign="center" width="70%">
+				<div id="summary">
+					<papertitle>
+					Introducing Recovery Behavior in Imitation Learning Policies
+					</papertitle>
+					<div style="height:5px;font-size:1px;">&nbsp;</div>
+					<font color=#696969> Work at the Robotics and AI Institute </font>
+					<div style="height:15px;font-size:1px;">&nbsp;</div>
+				</div>
+				<div id="detail">
+				<i>
+					<p><p style = "text-align:justify">
+					We introduce failure recovery behavior into BC-based policies without expensive in-the-loop experts, using corrective labels generated from learned dynamics models. This improved task success rates by 45%. 
+					</p>
+				</i>
+				</div>
+			</td>
+		</tr>
+
+		<tr>
+			<td width="25%" align="center">
+				<img src='data/media/Images/media_placeholder.svg' width="300" alt="Conditioning representations for multi-modal policies">
+			</td>
+			<td valign="center" width="70%">
+				<div id="summary">
+					<papertitle>
+					Conditioning Representations for Multi-Modal Policies
+					</papertitle>
+					<div style="height:5px;font-size:1px;">&nbsp;</div>
+					<font color=#696969> Work at the Robotics and AI Institute </font>
+					<div style="height:15px;font-size:1px;">&nbsp;</div>
+				</div>
+				<div id="detail">
+				<i>
+					<p><p style = "text-align:justify">
+					I'm exploring conditioning architectures for incorporating image, language, and tactile information into multi-modal diffusion, flow-matching, and VLA models (&pi;0, &pi;0.5, G0). 
+					</p>
+				</i>
+				</div>
+			</td>
+		</tr>
 
 		<!-- ###################################################################### -->
 		<!-- H2R -->
