@@ -328,8 +328,7 @@
 						<div style="height:5px;font-size:1px;">&nbsp;</div> 
 					<a href="https://arxiv.org/pdf/2603.12751" target="_blank">Paper</a> /									
 					<a href="https://rai-inst.com/resources/blog/show-dont-tell-detecting-novel-objects-by-watching-human-demonstrations/" target="_blank">Blog Post</a> /					
-					<a href="https://www.youtube.com/watch?v=gj4p0pc6KWc" target="_blank">Explainer Video</a> /
-					<a href="#" onclick="return toggleSDTMedia(this)">Show demo &amp; explainer &#9662;</a>
+					<a href="https://www.youtube.com/watch?v=gj4p0pc6KWc" target="_blank">Explainer Video</a>
 					<div style="height:15px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
@@ -343,25 +342,13 @@
 			</td>
 		</tr> 
 
-		<!-- SDT media (hidden until the "Show demo & explainer" link is clicked) -->
-		<tr id="sdtmedia" style="display:none;">
+		<!-- SDT media: demo (autoplay) and explainer -->
+		<tr id="sdtmedia">
 			<td colspan="2" align="center">
-				<script>
-					function toggleSDTMedia(link) {
-						var row = document.getElementById('sdtmedia');
-						var show = row.style.display === 'none';
-						row.style.display = show ? '' : 'none';
-						link.innerHTML = show ? 'Hide demo &amp; explainer &#9652;' : 'Show demo &amp; explainer &#9662;';
-						var frame = row.querySelector('iframe');
-						if (show && !frame.getAttribute('src')) { frame.setAttribute('src', frame.getAttribute('data-src')); }
-						if (!show) { row.querySelector('video').pause(); frame.setAttribute('src', ''); }
-						return false;
-					}
-				</script>
 				<div style="display:flex; flex-wrap:wrap; gap:16px; width:100%;">
 					<div style="flex:1 1 320px; min-width:0;">
 						<div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; background:#000;">
-							<video controls muted loop playsinline preload="none" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:contain;">
+							<video controls autoplay muted loop playsinline preload="auto" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:contain;">
 								<source src="https://rai-inst.com/wp-content/uploads/2026/06/Execution_all_sb_NoLight.mp4" type="video/mp4">
 							</video>
 						</div>
@@ -369,7 +356,7 @@
 					</div>
 					<div style="flex:1 1 320px; min-width:0;">
 						<div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden;">
-							<iframe data-src="https://www.youtube.com/embed/gj4p0pc6KWc" title="Show, Don't Tell explainer video" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+							<iframe src="https://www.youtube.com/embed/gj4p0pc6KWc" title="Show, Don't Tell explainer video" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 						</div>
 						<small><i>Explainer video (<a href="https://www.youtube.com/watch?v=gj4p0pc6KWc" target="_blank">watch on YouTube</a>)</i></small>
 					</div>
