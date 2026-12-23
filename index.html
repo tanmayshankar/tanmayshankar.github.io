@@ -193,6 +193,21 @@ img{box-shadow:0 2px 8px rgba(35,48,42,.10);}
 	/* sage-plum-green-titles */
 	papertitle{color:#2f6b4f;}
 	</style>
+	<style type="text/css">
+	/* sage-plum-green-titles v2 */
+	papertitle{color:#2f6b4f;}
+	h3{color:#2f6b4f;}
+	h2.top{font-size:1.5em !important;}
+	h2.sub{font-size:1.25em !important;}
+	h2.sec{cursor:pointer; user-select:none;}
+	h2.sec .arrow{font-size:.6em; color:#8a9a90; margin-left:8px; vertical-align:middle;}
+	#sec-updates td p{color:#7a3b69 !important;}
+	.hl{display:flex; gap:16px; flex-wrap:wrap; padding:6px 0 4px;}
+	.hl > div{flex:1 1 250px; min-width:0;}
+	.hl .vid{position:relative; aspect-ratio:16/9; overflow:hidden; background:#000; border-radius:10px;}
+	.hl .vid iframe, .hl .vid video{position:absolute; top:0; left:0; width:100%; height:100%; border:0;}
+	.hl .cap{margin-top:6px; font-size:14px; text-align:center;}
+	</style>
 </head>
 
 
@@ -277,7 +292,29 @@ img{box-shadow:0 2px 8px rgba(35,48,42,.10);}
 		<!-- Updates -->
 		<!-- ###################################################################### -->
 
-			<h2>Updates</h2>
+		<h2 class="sec top" data-target="sec-highlights">Highlights</h2>
+		<div class="sec-body" id="sec-highlights">
+			<div class="hl">
+				<div>
+					<div class="vid"><iframe src="https://www.youtube.com/embed/gj4p0pc6KWc" title="Show, Don't Tell explainer video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+					<div class="cap">Show, Don't Tell: explainer video</div>
+				</div>
+				<div>
+					<div class="vid"><video controls autoplay muted loop playsinline preload="auto" style="object-fit:contain;"><source src="https://rai-inst.com/wp-content/uploads/2026/06/Execution_all_sb_NoLight.mp4" type="video/mp4"></video></div>
+					<div class="cap">Show, Don't Tell: Spot executing tasks with novel objects</div>
+				</div>
+				<div>
+					<div class="vid"><iframe src="https://www.youtube.com/embed/w2CKzu_nkOU" title="Thesis talk" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+					<div class="cap">Ph.D. thesis talk</div>
+				</div>
+			</div>
+		</div>
+		<div style="height:12px;font-size:1px;">&nbsp;</div>
+		<hr>
+		<div style="height:12px;font-size:1px;">&nbsp;</div>
+
+		<h2 class="sec top" data-target="sec-updates">Updates</h2>
+		<div class="sec-body" id="sec-updates">
 		<table width="100%" align="center" border="0" cellspacing="6" cellpadding="0">
 			<colgroup>
 				<col span="1" style="width: 12%;">
@@ -312,6 +349,7 @@ img{box-shadow:0 2px 8px rgba(35,48,42,.10);}
 		  </tbody>
 		</tbody></table>
 		</div>
+		</div>
 		<br>
 		<hr>
 		
@@ -322,13 +360,17 @@ img{box-shadow:0 2px 8px rgba(35,48,42,.10);}
 		<!-- ###################################################################### -->
 		
 		
+		<h2 class="sec top" data-target="sec-research">Research Projects</h2>
+		<div class="sec-body" id="sec-research">
+
 		<table width="100%" align="center" border="0" cellspacing="0" cellpadding="0">
 		  <tr>
 			<td width="100%" valign="middle">
-			  <h2 style="font-size:1.3em;">Foundation Model Post-Training</h2>
+			  <h2 class="sec sub" data-target="sec-fm">Foundation Model Post-Training</h2>
 			</td>
 		  </tr>
-		</table>    
+		</table>
+		<div class="sec-body" id="sec-fm">
 
 	  <table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
 
@@ -385,9 +427,11 @@ img{box-shadow:0 2px 8px rgba(35,48,42,.10);}
 
 		<!-- SDT media: demo (autoplay) and explainer -->
 	</table>
+	</div>
 
 	<div style="height:20px;font-size:1px;">&nbsp;</div>
-	<h2 style="font-size:1.3em;">Dexterous Bimanual Policy Pre- &amp; Post-Training</h2>
+	<h2 class="sec sub" data-target="sec-dex">Dexterous Bimanual Policy Pre- &amp; Post-Training</h2>
+	<div class="sec-body" id="sec-dex">
 
 	<table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
 
@@ -494,9 +538,11 @@ img{box-shadow:0 2px 8px rgba(35,48,42,.10);}
 		</tr>
 		<tr><td colspan="2" style="padding-top:0;padding-bottom:0;"><hr style="border:0;border-top:1px solid #e3e3e3;margin:0;"></td></tr>
 	</table>
+	</div>
 
 	<div style="height:20px;font-size:1px;">&nbsp;</div>
-	<h2 style="font-size:1.3em;">Human to Robot Skill Transfer</h2>
+	<h2 class="sec sub" data-target="sec-h2r">Human to Robot Skill Transfer</h2>
+	<div class="sec-body" id="sec-h2r">
 
 	<table width="100%" align="center" border="0" cellspacing="0" cellpadding="3">
 
@@ -790,6 +836,8 @@ img{box-shadow:0 2px 8px rgba(35,48,42,.10);}
 		<!-- ###################################################################### -->
 
 	</table>
+	</div>
+	</div>
 
 	<br>
 	<div style="height:20px;font-size:1px;">&nbsp;</div>
@@ -800,13 +848,23 @@ img{box-shadow:0 2px 8px rgba(35,48,42,.10);}
 	<!-- Past Projects (folded by default) -->
 	<!-- ###################################################################### -->
 
-	<h2 style="font-size:1.3em;"><a href="#" id="pastprojects-toggle" onclick="return togglePastProjects();" style="text-decoration:none; color:inherit; font-size:inherit; font-family:inherit; font-weight:inherit;">Past Projects <span id="pastprojects-arrow">&#9656;</span></a></h2>
+	<h2 class="top"><a href="#" id="pastprojects-toggle" onclick="return togglePastProjects();" style="text-decoration:none; color:inherit; font-size:inherit; font-family:inherit; font-weight:inherit;">Past Projects <span id="pastprojects-arrow">&#9656;</span></a></h2>
 	<script>
 		function toggleDetail(a) {
 			var d = a.closest("td").querySelector("#detail");
 			d.classList.toggle("open");
 			return false;
 		}
+		function toggleSec(h) {
+			var b = document.getElementById(h.getAttribute("data-target"));
+			var open = b.style.display === "none";
+			b.style.display = open ? "" : "none";
+			h.querySelector(".arrow").innerHTML = open ? "&#9662;" : "&#9656;";
+		}
+		document.querySelectorAll("h2.sec").forEach(function(h) {
+			h.insertAdjacentHTML("beforeend", '<span class="arrow">&#9662;</span>');
+			h.addEventListener("click", function() { toggleSec(h); });
+		});
 		function togglePastProjects() {
 			var box = document.getElementById('pastprojects');
 			var open = box.style.display === 'none';
