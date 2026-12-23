@@ -306,13 +306,28 @@
 		<!-- ###################################################################### -->
 
 		
-		<tr>
-			<td width="25%" align="center">
-				<video width="300" autoplay muted playsinline preload="auto" style="display:block; max-width:100%;" onloadedmetadata="this.currentTime=22" onended="this.currentTime=22;this.play()">
-					<source src="https://rai-inst.com/wp-content/uploads/2026/06/Execution_all_sb_NoLight.mp4#t=22" type="video/mp4">
-				</video>
+				<tr id="sdtmedia">
+			<td colspan="2" align="center">
+				<div style="display:flex; flex-wrap:wrap; gap:16px; width:100%;">
+					<div style="flex:1 1 320px; min-width:0;">
+						<div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; background:#000;">
+							<video controls autoplay muted loop playsinline preload="auto" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:contain;">
+								<source src="https://rai-inst.com/wp-content/uploads/2026/06/Execution_all_sb_NoLight.mp4" type="video/mp4">
+							</video>
+						</div>
+						<small><i>Demo: Spot executing tasks with novel objects</i></small>
+					</div>
+					<div style="flex:1 1 320px; min-width:0;">
+						<div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden;">
+							<iframe src="https://www.youtube.com/embed/gj4p0pc6KWc" title="Show, Don't Tell explainer video" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+						</div>
+						<small><i>Explainer video (<a href="https://www.youtube.com/watch?v=gj4p0pc6KWc" target="_blank">watch on YouTube</a>)</i></small>
+					</div>
+				</div>
 			</td>
-			<td valign="center" width="70%">
+		</tr>
+		<tr>
+			<td valign="center">
 				<div id="summary">
 					<papertitle>
 					Show, Don't Tell: Detecting Novel Objects By Watching Human Demonstrations
@@ -334,29 +349,10 @@
 					</p>
 				</div>
 			</td>
-		</tr> 
+		</tr>
+		<tr><td><div style="height:20px;font-size:1px;">&nbsp;</div></td></tr> 
 
 		<!-- SDT media: demo (autoplay) and explainer -->
-		<tr id="sdtmedia">
-			<td colspan="2" align="center">
-				<div style="display:flex; flex-wrap:wrap; gap:16px; width:100%;">
-					<div style="flex:1 1 320px; min-width:0;">
-						<div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; background:#000;">
-							<video controls autoplay muted loop playsinline preload="auto" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:contain;">
-								<source src="https://rai-inst.com/wp-content/uploads/2026/06/Execution_all_sb_NoLight.mp4" type="video/mp4">
-							</video>
-						</div>
-						<small><i>Demo: Spot executing tasks with novel objects</i></small>
-					</div>
-					<div style="flex:1 1 320px; min-width:0;">
-						<div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden;">
-							<iframe src="https://www.youtube.com/embed/gj4p0pc6KWc" title="Show, Don't Tell explainer video" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-						</div>
-						<small><i>Explainer video (<a href="https://www.youtube.com/watch?v=gj4p0pc6KWc" target="_blank">watch on YouTube</a>)</i></small>
-					</div>
-				</div>
-			</td>
-		</tr>
 	</table>
 
 	<div style="height:20px;font-size:1px;">&nbsp;</div>
@@ -368,13 +364,16 @@
 		<!-- Bimanual dexterous policy learning (RAI) -->
 		<!-- ###################################################################### -->
 
-		<tr>
-			<td width="25%" align="center">
-				<video width="300" autoplay muted loop playsinline preload="auto" style="display:block; max-width:100%;" aria-label="Full assembly with bimanual dexterous policy">
+				<tr>
+			<td align="center">
+				<video autoplay muted loop playsinline preload="auto" style="display:block; width:100%;" aria-label="Full assembly with bimanual dexterous policy">
 					<source src="data/media/GIFS/FullAssembly.mp4" type="video/mp4">
 				</video>
+				<div style="margin-top:10px; border:2px dashed #ccc; color:#999; text-align:center; padding:28px 10px; font-size:0.9em;">Additional media coming soon</div>
 			</td>
-			<td valign="center" width="70%">
+		</tr>
+		<tr>
+			<td valign="center">
 				<div id="summary">
 					<papertitle>
 					Dexterous Bimanual Policy Post-Training Leveraging Demonstrations
@@ -393,14 +392,18 @@
 				</div>
 			</td>
 		</tr>
+		<tr><td><div style="height:20px;font-size:1px;">&nbsp;</div></td></tr>
 
-		<tr>
-			<td width="25%" align="center">
-				<video width="300" autoplay muted loop playsinline preload="auto" style="display:block; max-width:100%;" aria-label="Recovery behavior in imitation learning">
+				<tr>
+			<td align="center">
+				<video autoplay muted loop playsinline preload="auto" style="display:block; width:100%;" aria-label="Recovery behavior in imitation learning">
 					<source src="data/media/GIFS/IL_Recovery.mp4" type="video/mp4">
 				</video>
+				<div style="margin-top:10px; border:2px dashed #ccc; color:#999; text-align:center; padding:28px 10px; font-size:0.9em;">Additional media coming soon</div>
 			</td>
-			<td valign="center" width="70%">
+		</tr>
+		<tr>
+			<td valign="center">
 				<div id="summary">
 					<papertitle>
 					Introducing Recovery Behavior in Imitation Learning Policies
@@ -418,12 +421,15 @@
 				</div>
 			</td>
 		</tr>
+		<tr><td><div style="height:20px;font-size:1px;">&nbsp;</div></td></tr>
 
-		<tr>
-			<td width="25%" align="center">
-				<img src='data/media/Images/conditioning_modes_compact.svg' width="300" alt="Five modes of integrating conditioning information into a VLA">
+				<tr>
+			<td align="center">
+				<img src='data/media/Images/conditioning_modes_wide.svg' style="display:block; width:100%; margin:0 auto;" alt="Five modes of integrating conditioning information into a VLA">
 			</td>
-			<td valign="center" width="70%">
+		</tr>
+		<tr>
+			<td valign="center">
 				<div id="summary">
 					<papertitle>
 					Conditioning Representations for Multi-Modal Policies
@@ -441,6 +447,7 @@
 				</div>
 			</td>
 		</tr>
+		<tr><td><div style="height:20px;font-size:1px;">&nbsp;</div></td></tr>
 	</table>
 
 	<div style="height:20px;font-size:1px;">&nbsp;</div>
@@ -453,13 +460,13 @@
 		<!-- ###################################################################### -->
 
 		
-		<tr>
-			<td width="25%" align="center">
-				<!-- <img src='https://suddhu.github.io/midastouch-tactile/img/midastouch.gif' width="200"> -->
-				<!-- <img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/Images/TEMGS.JPG?raw=true' width="300"> -->
-				<img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/GIFS/H2R2.gif?raw=true' width="300">
+				<tr>
+			<td align="center">
+				<img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/GIFS/H2R2.gif?raw=true' style="display:block; margin:0 auto; width:100%; max-width:640px;">
 			</td>
-			<td valign="center" width="70%">
+		</tr>
+		<tr>
+			<td valign="center">
 				<div id="summary">
 					<papertitle>
 					Translating Agent-Environment Interactions across Humans and Robots
@@ -490,7 +497,8 @@
 					</p>
 				</div>
 			</td>
-		</tr> 
+		</tr>
+		<tr><td><div style="height:20px;font-size:1px;">&nbsp;</div></td></tr> 
 
 
 		<!-- ###################################################################### -->
@@ -498,13 +506,13 @@
 		<!-- ###################################################################### -->
 
 		
-		<tr>
-			<td width="25%" align="center">
-				<!-- <img src='https://suddhu.github.io/midastouch-tactile/img/midastouch.gif' width="200"> -->
-				<!-- <img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/Images/TEMGS.JPG?raw=true' width="300"> -->
-				<img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/GIFS/TEG.gif?raw=true' width="300">
+				<tr>
+			<td align="center">
+				<img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/GIFS/TEG.gif?raw=true' style="display:block; margin:0 auto; width:100%; max-width:731px;">
 			</td>
-			<td valign="center" width="70%">
+		</tr>
+		<tr>
+			<td valign="center">
 				<div id="summary">
 					<papertitle>
 					<!-- Translating Robot Skills: Learning Unsupervised Skill Correspondences across Humans and Robots -->
@@ -535,7 +543,8 @@
 					</p>
 				</div>
 			</td>
-		</tr> 
+		</tr>
+		<tr><td><div style="height:20px;font-size:1px;">&nbsp;</div></td></tr> 
 
 
 
@@ -544,11 +553,13 @@
 		<!-- LIA -->
 		<!-- ###################################################################### -->
 		
-		<tr>
-			<td width="25%" align="center">
-				<img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/GIFS/LIA3.gif?raw=true' width="300">
+				<tr>
+			<td align="center">
+				<img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/GIFS/LIA3.gif?raw=true' style="display:block; margin:0 auto; width:100%; max-width:455px;">
 			</td>
-			<td valign="center" width="70%">
+		</tr>
+		<tr>
+			<td valign="center">
 				<div id="summary">
 					<papertitle>
 					<!-- Translating Robot Skills: Learning Unsupervised Skill Correspondences across Humans and Robots -->
@@ -579,18 +590,21 @@
 					</p>
 				</div>
 			</td>
-		</tr> 
+		</tr>
+		<tr><td><div style="height:20px;font-size:1px;">&nbsp;</div></td></tr> 
 
 
 		<!-- ###################################################################### -->
 		<!-- TRS -->
 		<!-- ###################################################################### -->
 		
-		<tr>
-			<td width="25%" align="center">				
-				<img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/GIFS/TRS2.gif?raw=true' width="300">
+				<tr>
+			<td align="center">				
+				<img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/GIFS/TRS2.gif?raw=true' style="display:block; margin:0 auto; width:100%; max-width:548px;">
 			</td>
-			<td valign="center" width="70%">
+		</tr>
+		<tr>
+			<td valign="center">
 				<div id="summary">
 					<papertitle>
 					Translating Robot Skills: Learning Unsupervised Skill Correspondences across Humans and Robots
@@ -621,7 +635,8 @@
 					</p>
 				</div>
 			</td>
-		</tr> 
+		</tr>
+		<tr><td><div style="height:20px;font-size:1px;">&nbsp;</div></td></tr> 
 
 
 		<!-- ###################################################################### -->
@@ -629,12 +644,13 @@
 		<!-- ###################################################################### -->
 
 		
-		<tr>
-			<td width="25%" align="center">
-				<!-- <img src='https://suddhu.github.io/midastouch-tactile/img/midastouch.gif' width="200"> -->
-				<img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/Images/TDS.jpg?raw=true' width="300">
+				<tr>
+			<td align="center">
+				<img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/Images/TDS.jpg?raw=true' style="display:block; margin:0 auto; width:100%; ">
 			</td>
-			<td valign="center" width="70%">
+		</tr>
+		<tr>
+			<td valign="center">
 				<div id="summary">
 					<papertitle>
 					<!-- Translating Robot Skills: Learning Unsupervised Skill Correspondences across Humans and Robots -->
@@ -667,7 +683,8 @@
 					</p>
 				</div>
 			</td>
-		</tr> 
+		</tr>
+		<tr><td><div style="height:20px;font-size:1px;">&nbsp;</div></td></tr> 
 		
 		
 
@@ -675,11 +692,13 @@
 		<!-- LRS -->
 		<!-- ###################################################################### -->
 
-		<tr>
-			<td width="25%" align="center">
-				<img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/GIFS/LRS.gif?raw=true' width="300">
+				<tr>
+			<td align="center">
+				<img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/GIFS/LRS.gif?raw=true' style="display:block; margin:0 auto; width:100%; ">
 			</td>
-			<td valign="center" width="70%">
+		</tr>
+		<tr>
+			<td valign="center">
 				<div id="summary">
 					<papertitle>
 					Learning Robot Skills with Temporal Variational Inference
@@ -708,7 +727,8 @@
 
 				</div>
 			</td>
-		</tr> 
+		</tr>
+		<tr><td><div style="height:20px;font-size:1px;">&nbsp;</div></td></tr> 
 		
 		<!-- ###################################################################### -->
 		<!-- DMP -->
@@ -725,7 +745,7 @@
 	<!-- Past Projects (folded by default) -->
 	<!-- ###################################################################### -->
 
-	<h2 style="font-size:2.1em;"><a href="#" id="pastprojects-toggle" onclick="return togglePastProjects();" style="text-decoration:none; color:inherit; font-size:inherit; font-family:inherit; font-weight:inherit;">Past Projects <span id="pastprojects-arrow">&#9656;</span></a></h2>
+	<h2 style="font-size:1.3em;"><a href="#" id="pastprojects-toggle" onclick="return togglePastProjects();" style="text-decoration:none; color:inherit; font-size:inherit; font-family:inherit; font-weight:inherit;">Past Projects <span id="pastprojects-arrow">&#9656;</span></a></h2>
 	<script>
 		function togglePastProjects() {
 			var box = document.getElementById('pastprojects');

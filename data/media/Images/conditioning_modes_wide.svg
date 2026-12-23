@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 262" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ar" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#444"/></marker>
+    <style>
+      .t { font-size: 11px; font-weight: bold; text-anchor: middle; fill: #222; }
+      .b { font-size: 11px; text-anchor: middle; fill: #222; }
+      .s { font-size: 9px; text-anchor: middle; fill: #222; }
+      .box { fill: #fff; stroke: #333; stroke-width: 1.2; }
+      .vis { fill: #cfe0f5; stroke: #5b86b8; stroke-width: 1; }
+      .lan { fill: #fdeeb3; stroke: #c9a62b; stroke-width: 1; }
+      .con { fill: #f8c9c9; stroke: #c25a5a; stroke-width: 1; }
+      .ln { stroke: #444; stroke-width: 1.1; fill: none; marker-end: url(#ar); }
+      .sep { stroke: #ddd; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect width="750" height="262" fill="#fff"/>
+<g transform="translate(0,0)">
+<text class="t" x="75" y="22">1  Token-level</text><text class="t" x="75" y="35">concatenation</text>
+<rect class="con" x="12" y="206" width="38" height="18" rx="4"/><text class="s" x="31" y="219">Cond</text>
+<rect class="vis" x="56" y="206" width="38" height="18" rx="4"/><text class="s" x="75" y="219">Vis</text>
+<rect class="lan" x="100" y="206" width="38" height="18" rx="4"/><text class="s" x="119" y="219">Lang</text>
+<path class="ln" d="M31,206 L31,177"/>
+<path class="ln" d="M75,206 L75,177"/>
+<path class="ln" d="M119,206 L119,177"/>
+<rect class="box" x="10" y="150" width="130" height="26" rx="4"/><text class="b" x="75" y="167">VLM</text>
+<path class="ln" d="M75,150 L75,111"/>
+<rect class="box" x="25" y="85" width="100" height="26" rx="4"/><text class="s" x="75" y="102">Action Expert</text>
+</g>
+<g transform="translate(150,0)">
+<line class="sep" x1="0" y1="8" x2="0" y2="238"/>
+<text class="t" x="75" y="22">2  Feature-level</text><text class="t" x="75" y="35">modulation</text>
+<rect class="con" x="12" y="206" width="38" height="18" rx="4"/><text class="s" x="31" y="219">Cond</text>
+<rect class="vis" x="56" y="206" width="38" height="18" rx="4"/><text class="s" x="75" y="219">Vis</text>
+<rect class="lan" x="100" y="206" width="38" height="18" rx="4"/><text class="s" x="119" y="219">Lang</text>
+<path class="ln" d="M75,206 L75,177"/>
+<path class="ln" d="M119,206 L119,177"/>
+<path class="ln" d="M31,206 L31,184"/>
+<rect class="box" x="10" y="150" width="130" height="26" rx="4"/><text class="b" x="75" y="167">VLM</text>
+<circle cx="31" cy="176" r="6" fill="#fff" stroke="#333" stroke-width="1"/><text class="s" x="31" y="179">+</text><text class="s" x="31" y="167" style="font-size:8px">FiLM</text>
+<path class="ln" d="M75,150 L75,111"/>
+<rect class="box" x="25" y="85" width="100" height="26" rx="4"/><text class="s" x="75" y="102">Action Expert</text>
+</g>
+<g transform="translate(300,0)">
+<line class="sep" x1="0" y1="8" x2="0" y2="238"/>
+<text class="t" x="75" y="22">3  Action-level</text><text class="t" x="75" y="35">conditioning</text>
+<rect class="vis" x="12" y="206" width="38" height="18" rx="4"/><text class="s" x="31" y="219">Vis</text>
+<rect class="lan" x="56" y="206" width="38" height="18" rx="4"/><text class="s" x="75" y="219">Lang</text>
+<rect class="con" x="108" y="206" width="38" height="18" rx="4"/><text class="s" x="127" y="219">Cond</text>
+<path class="ln" d="M31,206 L31,177"/>
+<path class="ln" d="M75,206 L75,177"/>
+<path class="ln" d="M127,206 L127,111"/>
+<rect class="box" x="10" y="150" width="100" height="26" rx="4"/><text class="b" x="60" y="167">VLM</text>
+<path class="ln" d="M60,150 L60,111"/>
+<rect class="box" x="10" y="85" width="136" height="26" rx="4"/><text class="s" x="78" y="102">Action Expert</text>
+</g>
+<g transform="translate(450,0)">
+<line class="sep" x1="0" y1="8" x2="0" y2="238"/>
+<text class="t" x="75" y="22">4  Conditioning-</text><text class="t" x="75" y="35">driven expert</text>
+<rect class="vis" x="12" y="206" width="38" height="18" rx="4"/><text class="s" x="31" y="219">Vis</text>
+<rect class="lan" x="56" y="206" width="38" height="18" rx="4"/><text class="s" x="75" y="219">Lang</text>
+<rect class="con" x="108" y="206" width="38" height="18" rx="4"/><text class="s" x="127" y="219">Cond</text>
+<path class="ln" d="M31,206 L31,177"/>
+<path class="ln" d="M75,206 L75,177"/>
+<path class="ln" d="M127,206 L127,112 L111,112"/>
+<rect class="box" x="10" y="150" width="100" height="26" rx="4"/><text class="b" x="60" y="167">VLM</text>
+<path class="ln" d="M60,150 L60,125"/>
+<rect class="con" x="10" y="99" width="100" height="26" rx="4"/><text class="s" x="60" y="116">Cond Expert</text>
+<path class="ln" d="M60,99 L60,74"/>
+<rect class="box" x="10" y="48" width="100" height="26" rx="4"/><text class="s" x="60" y="65">Action Expert</text>
+</g>
+<g transform="translate(600,0)">
+<line class="sep" x1="0" y1="8" x2="0" y2="238"/>
+<text class="t" x="75" y="22">5  Guided</text><text class="t" x="75" y="35">refinement</text>
+<rect class="vis" x="12" y="206" width="38" height="18" rx="4"/><text class="s" x="31" y="219">Vis</text>
+<rect class="lan" x="56" y="206" width="38" height="18" rx="4"/><text class="s" x="75" y="219">Lang</text>
+<rect class="con" x="108" y="206" width="38" height="18" rx="4"/><text class="s" x="127" y="219">Cond</text>
+<path class="ln" d="M31,206 L31,177"/>
+<path class="ln" d="M75,206 L75,177"/>
+<path class="ln" d="M127,206 L127,61 L111,61"/>
+<rect class="box" x="10" y="150" width="100" height="26" rx="4"/><text class="b" x="60" y="167">VLM</text>
+<path class="ln" d="M60,150 L60,125"/>
+<rect class="box" x="10" y="99" width="100" height="26" rx="4"/><text class="s" x="60" y="116">Action Expert</text>
+<path class="ln" d="M60,99 L60,74"/>
+<rect class="con" x="10" y="48" width="100" height="26" rx="4"/><text class="s" x="60" y="65">Refine Expert</text>
+</g>
+<g transform="translate(205,252)"><rect class="vis" x="0" y="-8" width="11" height="10" rx="2"/><text class="s" x="16" y="0" style="text-anchor:start">Image</text><rect class="lan" x="70" y="-8" width="11" height="10" rx="2"/><text class="s" x="86" y="0" style="text-anchor:start">Language</text><rect class="con" x="160" y="-8" width="11" height="10" rx="2"/><text class="s" x="176" y="0" style="text-anchor:start">Conditioning (tactile, force, ...)</text></g>
+</svg>
