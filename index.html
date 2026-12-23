@@ -742,6 +742,38 @@
 		<!-- DMP -->
 		<!-- ###################################################################### -->
 
+	</table>
+
+	<br>
+	<div style="height:20px;font-size:1px;">&nbsp;</div>
+	<hr>
+	<br>
+
+	<!-- ###################################################################### -->
+	<!-- Past Projects (folded by default) -->
+	<!-- ###################################################################### -->
+
+	<h2><a href="#" id="pastprojects-toggle" onclick="return togglePastProjects();" style="text-decoration:none; color:inherit;">Past Projects <span id="pastprojects-arrow">&#9656;</span></a></h2>
+	<script>
+		function togglePastProjects() {
+			var box = document.getElementById('pastprojects');
+			var open = box.style.display === 'none';
+			box.style.display = open ? 'block' : 'none';
+			document.getElementById('pastprojects-arrow').innerHTML = open ? '&#9662;' : '&#9656;';
+			return false;
+		}
+	</script>
+
+	<div id="pastprojects" style="display:none;">
+
+	<h3>Robot Learning Projects</h3>
+
+	<table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
+
+		<!-- ###################################################################### -->
+		<!-- DMP -->
+		<!-- ###################################################################### -->
+
 		<tr>
 			<td width="25%" align="center">
 				<img src='https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/media/GIFS/DMP.gif?raw=true' width="300">
@@ -1071,7 +1103,7 @@
 
 	</table>
 
-
+	</div>
 
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
   <tr><td>
