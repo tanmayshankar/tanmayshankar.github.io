@@ -129,7 +129,7 @@
 		}
 
 
-	#summary:hover + #detail, #detail:hover {
+	#detail.open {
 	display: block;
 	}
 	#detail {
@@ -339,8 +339,8 @@
 						<div style="height:5px;font-size:1px;">&nbsp;</div> 
 					<a href="https://arxiv.org/pdf/2603.12751" target="_blank">Paper</a> /									
 					<a href="https://rai-inst.com/resources/blog/show-dont-tell-detecting-novel-objects-by-watching-human-demonstrations/" target="_blank">Blog Post</a> /					
-					<a href="https://www.youtube.com/watch?v=gj4p0pc6KWc" target="_blank">Explainer Video</a>
-					<div style="height:15px;font-size:1px;">&nbsp;</div>
+					<a href="https://www.youtube.com/watch?v=gj4p0pc6KWc" target="_blank">Explainer Video</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>
+					<div style="height:0px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
 				<i>
@@ -350,7 +350,6 @@
 				</div>
 			</td>
 		</tr>
-		<tr><td><div style="height:4px;font-size:1px;">&nbsp;</div></td></tr> 
 
 		<!-- SDT media: demo (autoplay) and explainer -->
 	</table>
@@ -372,9 +371,8 @@
 							<source src="data/media/GIFS/FullAssembly.mp4" type="video/mp4">
 						</video>
 					</div>
-					<div style="flex:1 1 0; min-width:0; display:flex; align-items:center;"><img src="data/media/GIFS/recipe_demo_rl_transition.gif" alt="data/media/GIFS/recipe_demo_rl_transition.gifL" style="display:block; width:100%;"></div>
+					<div style="flex:1 1 0; min-width:0; display:flex; align-items:center;"><img src="data/media/GIFS/recipe_build.gif" alt="Animated build-up of the bootstrapped policy learning recipe, with color legend" style="display:block; width:100%;"></div>
 				</div>
-				<div style="margin-top:10px;"><img src="data/media/GIFS/recipe_build.gif" alt="data/media/GIFS/recipe_build.gifL" style="display:block; width:100%;"></div>
 			</td>
 		</tr>
 		<tr>
@@ -385,7 +383,9 @@
 					</papertitle>
 					<div style="height:5px;font-size:1px;">&nbsp;</div>
 					<font color=#696969> IC work at the Robotics and AI Institute </font>
-					<div style="height:15px;font-size:1px;">&nbsp;</div>
+					<div style="height:5px;font-size:1px;">&nbsp;</div>
+					<a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>
+					<div style="height:0px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
 				<i>
@@ -397,7 +397,6 @@
 				</div>
 			</td>
 		</tr>
-		<tr><td><div style="height:4px;font-size:1px;">&nbsp;</div></td></tr>
 
 				<tr>
 			<td align="center">
@@ -407,7 +406,7 @@
 							<source src="data/media/GIFS/IL_Recovery.mp4" type="video/mp4">
 						</video>
 					</div>
-					<div style="flex:1 1 0; min-width:0; display:flex; align-items:center;"><img src="data/media/Images/il_recovery_schematic.png" alt="Schematic of perturbations and recovery demonstrations" style="display:block; width:100%;"></div>
+					<div style="flex:1 1 0; min-width:0; display:flex; align-items:center;"><img src="data/media/GIFS/il_recovery_build.gif" alt="Animated schematic: expert demonstration, covariate-shift drift, DART perturbations, recovery labels, and the recovery-trained policy" style="display:block; width:100%;"></div>
 				</div>
 			</td>
 		</tr>
@@ -419,7 +418,9 @@
 					</papertitle>
 					<div style="height:5px;font-size:1px;">&nbsp;</div>
 					<font color=#696969> IC work at the Robotics and AI Institute </font>
-					<div style="height:15px;font-size:1px;">&nbsp;</div>
+					<div style="height:5px;font-size:1px;">&nbsp;</div>
+					<a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>
+					<div style="height:0px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
 				<i>
@@ -430,22 +431,26 @@
 				</div>
 			</td>
 		</tr>
-		<tr><td><div style="height:4px;font-size:1px;">&nbsp;</div></td></tr>
 
 				<tr>
 			<td align="center">
-				<img src='data/media/Images/conditioning_modes_wide.svg' style="display:block; width:100%; margin:0 auto;" alt="Five modes of integrating conditioning information into a VLA">
+				<div style="display:flex; gap:16px; align-items:center;">
+					<div style="flex:1 1 0; min-width:0;"><img src="data/media/Images/conditioning_streams.svg" style="display:block; width:100%;" alt="Adding image, language, segmentation mask, tactile, and scene graph streams to a multi-modal policy"></div>
+					<div style="flex:1 1 0; min-width:0;"><img src="data/media/Images/conditioning_modes_grid.svg" style="display:block; width:100%;" alt="Five modes of integrating conditioning information into a VLA"></div>
+				</div>
 			</td>
 		</tr>
 		<tr>
 			<td valign="center">
 				<div id="summary">
 					<papertitle>
-					Conditioning Representations for Multi-Modal Policies
+					Post-training diffusion models &amp; VLAs with multi-modal conditioning information
 					</papertitle>
 					<div style="height:5px;font-size:1px;">&nbsp;</div>
 					<font color=#696969> Work at the Robotics and AI Institute </font>
-					<div style="height:15px;font-size:1px;">&nbsp;</div>
+					<div style="height:5px;font-size:1px;">&nbsp;</div>
+					<a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>
+					<div style="height:0px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
 				<i>
@@ -456,7 +461,6 @@
 				</div>
 			</td>
 		</tr>
-		<tr><td><div style="height:4px;font-size:1px;">&nbsp;</div></td></tr>
 	</table>
 
 	<div style="height:20px;font-size:1px;">&nbsp;</div>
@@ -497,8 +501,8 @@
 					<a href="https://github.com/tanmayshankar/tanmayshankar.github.io/data/papers/IROS_2024_Draft.pdf" target="_blank">Paper</a> /									
 					<a href="https://sites.google.com/view/interaction-abstractions" target="_blank">Website</a> /
 					<a href="https://github.com/tanmayshankar/CausalSkillLearning" target="_blank">Code</a> /
-					<a href="https://youtu.be/amEA4JuZxzg" target="_blank">Video</a>
-					<div style="height:2px;font-size:1px;">&nbsp;</div>
+					<a href="https://youtu.be/amEA4JuZxzg" target="_blank">Video</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>
+					<div style="height:24px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
 				<i>
@@ -544,9 +548,11 @@
 						[<font color=#009933>Oral: 6% acceptance rate</font>] -->
 						<div style="height:5px;font-size:1px;">&nbsp;</div> 
 					<!-- <a href="https://github.com/tanmayshankar/CausalSkillLearning" target="_blank">Code</a>					 -->
-					<div style="height:2px;font-size:1px;">&nbsp;</div>
+					<div style="height:5px;font-size:1px;">&nbsp;</div>
+					<a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>
+					<div style="height:24px;font-size:1px;">&nbsp;</div>
 				</div>
-				<div id=	"detail">
+				<div id="detail">
 				<i>
 					<p><p style = "text-align:justify">					
 					Inspired by the success of my work translating skills across human and robot arms, along with collaborators from the University of Auckland, I'm exploring whether we can apply equivalent strategies to translating EMG signals to control dextrous robot and prosthetic hands. 
@@ -592,8 +598,8 @@
 					<a href="https://aligning-robot-human-representations.github.io/docs/camready_9.pdf"  target="_blank">Paper</a> /					
 					<a href="https://sites.google.com/view/interaction-abstractions" target="_blank">Website</a> /
 					<a href="https://github.com/tanmayshankar/CausalSkillLearning" target="_blank">Code</a> /
-					<a href="https://www.youtube.com/watch?v=DhgBu8IYUEo" target="_blank">Video</a>
-					<div style="height:2px;font-size:1px;">&nbsp;</div>
+					<a href="https://www.youtube.com/watch?v=DhgBu8IYUEo" target="_blank">Video</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>
+					<div style="height:24px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
 				<i>
@@ -637,8 +643,8 @@
 					<a href="https://proceedings.mlr.press/v162/shankar22a/shankar22a.pdf"  target="_blank">Paper</a> /
 					<a href="https://icml.cc/virtual/2022/spotlight/16262" target="_blank">Talk</a> /
 					<a href="https://sites.google.com/view/translatingrobotskills/home" target="_blank">Website</a> /
-					<a href="https://github.com/tanmayshankar/CausalSkillLearning" target="_blank">Code</a>					
-					<div style="height:2px;font-size:1px;">&nbsp;</div>
+					<a href="https://github.com/tanmayshankar/CausalSkillLearning" target="_blank">Code</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>					
+					<div style="height:24px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
 				<i>
@@ -683,8 +689,8 @@
 					<!-- <a href="https://aligning-robot-human-representations.github.io/docs/camready_9.pdf"  target="_blank">Paper</a> / -->
 					<!-- <a href="https://icml.cc/virtual/2022/spotlight/16262" target="_blank">Talk</a> / -->
 					<!-- <a href="https://sites.google.com/view/interaction-abstractions" target="_blank">Website</a> / -->
-					<a href="https://github.com/tanmayshankar/CausalSkillLearning" target="_blank">Code</a>					
-					<div style="height:2px;font-size:1px;">&nbsp;</div>
+					<a href="https://github.com/tanmayshankar/CausalSkillLearning" target="_blank">Code</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>					
+					<div style="height:24px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
 				<i>
@@ -727,8 +733,8 @@
 					<a href="http://proceedings.mlr.press/v119/shankar20b/shankar20b.pdf"  target="_blank">Paper</a> /
 					<a href="https://slideslive.com/38927968/learning-robot-skills-with-temporal-variational-inference?ref=recommended" target="_blank">Talk</a> /
 					<a href="https://sites.google.com/view/learning-causal-skills" target="_blank">Website</a> /
-					<a href="https://github.com/tanmayshankar/CausalSkillLearning" target="_blank">Code</a>					
-					<div style="height:2px;font-size:1px;">&nbsp;</div>
+					<a href="https://github.com/tanmayshankar/CausalSkillLearning" target="_blank">Code</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>					
+					<div style="height:24px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
 				<i>
@@ -759,6 +765,11 @@
 
 	<h2 style="font-size:1.3em;"><a href="#" id="pastprojects-toggle" onclick="return togglePastProjects();" style="text-decoration:none; color:inherit; font-size:inherit; font-family:inherit; font-weight:inherit;">Past Projects <span id="pastprojects-arrow">&#9656;</span></a></h2>
 	<script>
+		function toggleDetail(a) {
+			var d = a.closest("td").querySelector("#detail");
+			d.classList.toggle("open");
+			return false;
+		}
 		function togglePastProjects() {
 			var box = document.getElementById('pastprojects');
 			var open = box.style.display === 'none';
@@ -804,6 +815,7 @@
 						[<font color=#009933>Oral: 6% acceptance rate</font>] -->
 						<div style="height:5px;font-size:1px;">&nbsp;</div> 
 					<!-- <a href="https://github.com/tanmayshankar/CausalSkillLearning" target="_blank">Code</a>					 -->
+					<a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>
 					<div style="height:15px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
@@ -842,7 +854,7 @@
 					<a href="https://openreview.net/forum?id=rkgHY0NYwr"  target="_blank">Paper</a> /
 					<a href="https://iclr.cc/virtual_2020/poster_rkgHY0NYwr.html" target="_blank">Talk</a> /
 					<a href="https://sites.google.com/view/discovering-motor-programs/home" target="_blank">Website</a> /
-					<a href="https://github.com/tanmayshankar/DiscoverMotorPrograms" target="_blank">Code</a>					
+					<a href="https://github.com/tanmayshankar/DiscoverMotorPrograms" target="_blank">Code</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>					
 					<div style="height:15px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
@@ -878,7 +890,7 @@
 					<div style="height:5px;font-size:1px;">&nbsp;</div>
 					<a href="http://proceedings.mlr.press/v87/shankar18a/shankar18a.pdf"  target="_blank">Paper</a> /
 					<a href="https://video.ethz.ch/events/2018/corl/4a7708ac-fcb6-4704-83a6-8345ba722540.html?time=13m13s" target="_blank">Talk</a> /
-					<a href="https://github.com/tanmayshankar/ParsingbyImitation" target="_blank">Code</a>
+					<a href="https://github.com/tanmayshankar/ParsingbyImitation" target="_blank">Code</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>
 					<!-- <a href="https://youtu.be/L-h8t9-iSFE" target="_blank">Presentation</a> -->
 					<div style="height:15px;font-size:1px;">&nbsp;</div>
 				</div>
@@ -915,7 +927,7 @@
 					<a href="https://arxiv.org/abs/1701.02392"  target="_blank">Paper</a> /
 					<!-- <a href="https://sites.google.com/view/discovering-motor-programs/home" target="_blank">Website</a> / -->					
 					<a href="https://www.youtube.com/watch?v=gpwA3QNTPOQ" target="_blank">Talk</a> /
-					<a href="https://github.com/tanmayshankar/RCNN_MDP" target="_blank">Code</a> 				
+					<a href="https://github.com/tanmayshankar/RCNN_MDP" target="_blank">Code</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a> 				
 					<div style="height:15px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
@@ -964,7 +976,7 @@
 					[<font color=#009933>Oral: 6% acceptance rate</font>] -->
 					<div style="height:5px;font-size:1px;">&nbsp;</div>
 					<a href="https://dl.acm.org/citation.cfm?id=2846727"  target="_blank">Paper</a> /
-					<a href="https://www.youtube.com/watch?v=KfomwSxaSbc" target="_blank">Talk</a> 
+					<a href="https://www.youtube.com/watch?v=KfomwSxaSbc" target="_blank">Talk</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a> 
 					<!-- <a href="https://github.com/tanmayshankar/RCNN_MDP" target="_blank">Code</a> 				 -->
 					<div style="height:15px;font-size:1px;">&nbsp;</div>
 				</div>
@@ -999,7 +1011,7 @@
 					[<font color=#009933>Oral: 6% acceptance rate</font>] -->
 					<div style="height:5px;font-size:1px;">&nbsp;</div>
 					<a href="https://dl.acm.org/citation.cfm?id=2846716"  target="_blank">Paper</a> /
-					<a href="https://www.youtube.com/watch?v=oQcY104Zt-U&feature=emb_logo" target="_blank">Talk</a> 
+					<a href="https://www.youtube.com/watch?v=oQcY104Zt-U&feature=emb_logo" target="_blank">Talk</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a> 
 					<!-- <a href="https://github.com/tanmayshankar/RCNN_MDP" target="_blank">Code</a> 				 -->
 					<div style="height:15px;font-size:1px;">&nbsp;</div>
 				</div>
@@ -1043,7 +1055,7 @@
 					<div style="height:5px;font-size:1px;">&nbsp;</div>
 					<a href="https://arxiv.org/pdf/1803.01446.pdf"  target="_blank">Paper</a>					
 					<a href="https://www.youtube.com/watch?v=-CkI0t_8xUk&ab_channel=HadiSalman" target="_blank">Video 1</a>
-					<a href="https://www.youtube.com/watch?v=s5yEO7JqwVY&ab_channel=HadiSalman" target="_blank">Video 2</a>					
+					<a href="https://www.youtube.com/watch?v=s5yEO7JqwVY&ab_channel=HadiSalman" target="_blank">Video 2</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>					
 					<div style="height:15px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
@@ -1072,7 +1084,7 @@
 					<font color=#696969>Course Project, Deep Reinforcement Learning, CMU</font>
 					<div style="height:5px;font-size:1px;">&nbsp;</div>
 					<a href="https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/papers/tanmay_deepvectorpolicyfields.pdf"  target="_blank">Paper</a> /
-					<a href="https://www.youtube.com/watch?v=GjJNbsTeJqE&ab_channel=TanmayShankar" target="_blank">Video</a> 
+					<a href="https://www.youtube.com/watch?v=GjJNbsTeJqE&ab_channel=TanmayShankar" target="_blank">Video</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a> 
 					<!-- <a href="https://github.com/tanmayshankar/RCNN_MDP" target="_blank">Code</a> 				 -->
 					<div style="height:15px;font-size:1px;">&nbsp;</div>
 				</div>
@@ -1104,7 +1116,7 @@
 					<font color=#696969>Internship Project, Stanford Intelligent Systems Lab</font>				
 					<div style="height:5px;font-size:1px;">&nbsp;</div>
 					<a href="https://github.com/tanmayshankar/tanmayshankar.github.io/blob/master/data/papers/Cooperative%20Vision-Based%20Collision%20Avoidance%20for%20Unmanned%20Aircraft.pdf"  target="_blank">Paper</a> /
-					<a href="https://www.youtube.com/watch?v=xQATigz05-0&feature=emb_title&ab_channel=TanmayShankar" target="_blank">Video</a> 
+					<a href="https://www.youtube.com/watch?v=xQATigz05-0&feature=emb_title&ab_channel=TanmayShankar" target="_blank">Video</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a> 
 					<!-- <a href="https://github.com/tanmayshankar/RCNN_MDP" target="_blank">Code</a> 				 -->
 					<div style="height:15px;font-size:1px;">&nbsp;</div>
 				</div>
@@ -1135,7 +1147,7 @@
 					<div style="height:5px;font-size:1px;">&nbsp;</div>
 					<font color=#696969>Summer Internship Project, CMU, 2014</font>
 					<div style="height:5px;font-size:1px;">&nbsp;</div>
-					<a href="https://www.youtube.com/watch?v=_sbNZ0pKnAQ&ab_channel=TanmayShankar" target="_blank">Video</a>
+					<a href="https://www.youtube.com/watch?v=_sbNZ0pKnAQ&ab_channel=TanmayShankar" target="_blank">Video</a> / <a href="javascript:void(0)" onclick="return toggleDetail(this);">Description</a>
 					<div style="height:15px;font-size:1px;">&nbsp;</div>
 				</div>
 				<div id="detail">
